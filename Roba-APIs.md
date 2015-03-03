@@ -13,3 +13,18 @@
 
 #####protected void robaRandomClickOnView()
 - Provides a random click on the view.
+
+#####protected int robaGetViewCount(Class viewClass, String resourceId)
+- Return the count of the specific views.
+
+
+#####protected List<View> robaGetViewsWithResourceId(Class viewClass, String resourceName)
+- Return an arrayList that contains the specific views.
+
+#####protected void robaWaitForViewByResourceId(String resourceId)
+- Wait fot the specific view.
+
+#####protected void robaRandomClickInViews(List<View> targetViews)
+- Click a random view in the lists.
+
+
